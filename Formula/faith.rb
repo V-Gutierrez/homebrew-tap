@@ -1,10 +1,10 @@
 class Faith < Formula
   desc "Agent-first Bible CLI — multi-locale, deterministic, offline"
   homepage "https://github.com/V-Gutierrez/faith"
-  url "https://static.crates.io/crates/faith/faith-0.1.1-alpha.0.crate"
-  sha256 "aec1996c383c428bbd40a2736321933fd7fea730a0dc66678e51954a356ef5cb"
+  url "https://static.crates.io/crates/faith/faith-0.2.0.crate"
+  sha256 "1dbef66d432a1cb469d69bf8acd52367a18c73d783584b5a351c49811629a975"
   license any_of: ["MIT", "Apache-2.0"]
-  version "0.1.1-alpha.0"
+  version "0.2.0"
   head "https://github.com/V-Gutierrez/faith.git", branch: "main"
 
   depends_on "rust" => :build
